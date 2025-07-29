@@ -36,7 +36,7 @@ class TestLuma:
         time.sleep(3)
         # driver.back()
 
-    @pytest.mark.sign_in
+    @pytest.mark.sign_ins
     def test_sign_in_user(self):
         driver = webdriver.Chrome()
         driver.get("https://magento.softwaretestingboard.com/")
