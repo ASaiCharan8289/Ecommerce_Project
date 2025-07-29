@@ -81,7 +81,7 @@ class TestLuma:
         # dp_colour1 = Select(dp_colour)
         # dp_colour1.select_by_index(2)
         dp_colour.click()
-        time.sleep(3)
+        time.sleep(5)
 
         # dp_quan = driver.find_element(By.CSS_SELECTOR, '[title="Qty"]')   # Quantity
         # time.sleep(3)
