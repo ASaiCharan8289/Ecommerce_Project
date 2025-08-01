@@ -6,7 +6,9 @@ from selenium.webdriver.common.by import By
 
 
 class TestLuma:
-
+"""
+This is an testluma locators and testcases
+"""
     @pytest.mark.reg
     def test_user_creation(self):
         driver = webdriver.Chrome()
